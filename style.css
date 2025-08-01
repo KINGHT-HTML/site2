@@ -1,0 +1,345 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    color: #000000;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+a:hover{color:rgb(0, 0, 0);}
+body{
+    background-color: #6aa564;
+}
+.container{
+    max-width:1200px;
+    margin: 0 auto;
+}
+/* Голова сайта */
+.header{
+    background-color: #2b9930;
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+.header__nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 700px;
+    margin: 0 auto;
+}
+.header__nav-items{
+    text-decoration: none;
+    font-size: 20px;
+}
+/* Тело сайта */
+.slider{
+    background-color: #2b9930 ;
+    border-radius: 20px;
+    width: 100%;
+    height: 400px;
+    margin-top: 10px;
+    display: flex;
+}
+.slider__title{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+.slider-img{
+    background-image: url('img/Capibara.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+    height: 100%;
+    border-radius: 20px 0 0 20px;
+}
+
+
+.slider__info{
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.slider__info-title{
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+}
+.slider__info-text{
+    font-size: 20px;
+    margin: 20px 0;
+}
+.slider__info-link{
+    text-decoration: none;
+}
+.slider__smen{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 50px ;
+}
+.slider__smen img{
+    width: 45px;
+}
+.search{
+     background-color: #2b9930;
+    border-radius: 20px;
+    width: 100%;
+    height: 140px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+}
+.search__title{
+    font-size: 24px ;
+    color: #ffff;
+    
+
+}
+.search__form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.search__input{
+    border:2px solid #aaeba4;
+    border-radius: 20px 0 0 20px;
+    background-color: #87d87c;
+    width: 350px;
+    height: 40px;
+
+    padding: 5px 30px;
+    
+}
+.search__button{
+    border: 2px solid #aaeba4;
+    background-color: #87d87c;
+    color: #ffff;
+    width: 70px;
+    height: 40px;
+    border-radius: 0px 20px 20px 0px;
+}
+.about_us{
+     background-color: #2b9930;
+    border-radius: 20px;
+    width: 100%;
+    height: 400px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 10px;
+    gap: 20px;
+    
+}
+.about_us__items{
+    display: flex;
+    justify-content: space-between;
+}
+.about_us__item{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    font-size: 24px;
+    padding: 20px;
+    
+}
+.about_us__img{
+    background-image: url('img/forest.webp');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 200px;
+    border-radius: 20px ;
+}
+.animal_card{
+     background-color: #2b9930;
+    border-radius: 20px;
+    width: 100%;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+    padding: 20px;
+   
+    
+}
+.animal_card__title{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.animal__cards{
+display: flex;
+flex-wrap: wrap; 
+gap: 40px;
+width: 100%;
+height: 100%;
+
+}
+.animal__card{
+display: flex;
+flex-direction: column;
+width: 30%;
+height: 50%;
+
+
+}
+.animal__card-img{
+    background-image: url('img/Bombat.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 200px;
+    border-radius: 20px ;
+    width: 360px; ;
+    height: 70%;
+}
+.animal__card-info{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 30%;
+}
+.animal__card-info-desk{
+    font-size: 20px;
+}
+.slider__reviews{
+ background-color: #2b9930;
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    display: flex;
+    
+    overflow: hidden;
+    padding: 15px;
+}
+.slider__reviews-item{
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    display: flex;
+}
+.slider__reviews-img{
+    background-image: url('img/Ferret.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 600px;
+    height: auto;
+    border-radius: 20px 0 0 20px;
+}
+.slider__reviews-info{
+     width: 480px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+.slider__reviews-info-name{
+    text-align: center;
+    font-size: 24px;
+}
+.slider__reviews-info-date{
+    font-size: 22px;
+    text-align: end;
+}
+.slider__reviews-info-text{
+    font-size: 18px;
+    text-align: center;
+}
+.slider__reviews-smen{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 20px ;
+} 
+
+.slider__reviews-smen img{
+    width: 35px;
+}
+.subscription{
+ background-color: #2b9930;
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.subscription__title{
+    text-align: center;
+    font-size: 24px;
+
+}
+.subscription__email{
+    width: 600px;
+    border-radius: 15px;
+    height: 30px;
+    border: 2px solid #2b9930;
+    background-color: #87d87c;
+    text-align: center;
+}
+.subscription__radio{
+    display: flex;
+    font-size: 16px;
+    gap:5px;   
+
+}
+.subscription__radio-button{
+    width: 15px;
+}
+.subscription__button{
+    width: 300px;
+    height: 40px;
+    border:none;
+    border-radius:  10px;
+    background-color:#87d87c;
+    color: #000000;
+    font-size: 24px
+}
+/* Подвал сайта */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 20px;
+    gap: 20px;
+}
+.footer__info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 30%;
+}
+.footer__info-link{
+    text-decoration: none;
+    font-size: 20px;
+}
+.footer__nav{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+.footer__nav a{
+    text-decoration: none;
+    text-decoration: 18px;
+}
